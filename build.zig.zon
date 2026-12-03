@@ -23,8 +23,8 @@
             .lazy = true,
         },
         .zgpu = .{
-            .url = "https://github.com/zig-gamedev/zgpu/archive/e6d8103b3c34ce1d6aab4db86dedf9ac889b4e67.tar.gz",
-            .hash = "zgpu-0.12.0-dev-nqFT5DSoCACIu3-Gnwlg3Gv1if5vU5RBhpk8o6r6-vqk",
+            .url = "git+https://github.com/zig-gamedev/zgpu?ref=main#c944c734f8e352056cf8c1f69d2090c96ca659a2",
+            .hash = "zgpu-0.12.0-dev-nqFT5M-oCACfTMBjC5-__rRDBhjGKT0_Pupb-MP8CNPq",
             .lazy = true,
         },
         .zsdl = .{

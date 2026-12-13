@@ -1241,10 +1241,10 @@ pub const Style = extern struct {
     }
 
     pub fn getColor(style: Style, idx: StyleCol) [4]f32 {
-        return style.colors[@intCast(@backingInt(idx))];
+        return style.colors[@intCast(@intFromEnum(idx))];
     }
     pub fn setColor(style: *Style, idx: StyleCol, color: [4]f32) void {
-        style.colors[@intCast(@backingInt(idx))] = color;
+        style.colors[@intCast(@intFromEnum(idx))] = color;
     }
 };
 /// `pub fn getStyle() *Style`
@@ -2024,7 +2024,7 @@ pub fn comboFromEnum(
     comptime {
         for (enum_type_info.field_names, enum_type_info.field_values, 0..) |name, value, i| {
             item_names = item_names ++ name ++ "\x00";
-            const e: EnumType = @fromBackingInt(@intCast(value));
+            const e: EnumType = @enumFromInt(value);
             field_name_to_index_list[i] = .{ name, @intCast(i) };
             index_to_enum[i] = e;
         }
